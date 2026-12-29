@@ -5,8 +5,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-PRODUCT_MAKEFILES := $(LOCAL_DIR)/twrp_z3q.mk
+PRODUCT_MAKEFILES := $(LOCAL_DIR)/twrp_gts7lwifi.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_z3q-eng \
-    twrp_z3q-userdebug
+    twrp_gts7lwifi-eng \
+    twrp_gts7lwifi-userdebug

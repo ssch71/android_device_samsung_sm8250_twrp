@@ -6,7 +6,7 @@
 #
 # TWRP only runs /cache/recovery/openrecoveryscript at startup while
 # tw_is_encrypted is 0 (twrp.cpp: "Run any outstanding OpenRecoveryScript").
-# On z3q /data is file-based encrypted and TWRP decrypts it on its own without
+# On gts7lwifi /data is file-based encrypted and TWRP decrypts it on its own without
 # a decrypt page, which leaves tw_is_encrypted at 1, so the script is skipped
 # and Android deletes it on the next boot. UN1CA Updates installs through that
 # script, and ended up on the TWRP main menu instead.

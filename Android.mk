@@ -7,6 +7,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),z3q)
+ifeq ($(TARGET_DEVICE),gts7lwifi)
 include $(call all-makefiles-under,$(LOCAL_PATH))
 endif
