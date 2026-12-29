@@ -5,7 +5,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/samsung/z3q
+DEVICE_PATH := device/samsung/r8q
 
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
@@ -86,13 +86,13 @@ BOARD_ROOT_EXTRA_FOLDERS := carrier efs sec_efs keydata keyrefuge metadata misc 
 
 TW_THEME := portrait_hdpi
 # Reserve the top of the display for the camera cutout.
-TW_Y_OFFSET := 100
-TW_H_OFFSET := -100
+TW_Y_OFFSET := 89
+TW_H_OFFSET := -89
 TW_FRAMERATE := 120
 TW_SCREEN_BLANK_ON_BOOT := true
 TW_INPUT_BLACKLIST := "hbtp_vm"
 TW_BRIGHTNESS_PATH := "/sys/class/backlight/panel0-backlight/brightness"
-TW_DEFAULT_BRIGHTNESS := 22500
+TW_DEFAULT_BRIGHTNESS := 191
 
 TW_DEVICE_VERSION := GoRhanHee
 TW_CUSTOM_CPU_TEMP_PATH := "/sys/class/thermal/thermal_zone1/temp"
